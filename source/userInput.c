@@ -445,7 +445,7 @@ size_t sanitizeMetaString(char* meta_arg){
         "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
         "abcdefghijklmnopqrstuvwxyz"
         "0123456789"
-        " ?!@#$%^&*_-~+=.<>|";
+        " ?!@#$%^&*_-~+=.<>|,";
 
     size_t inplace_insert = 0;
     for(int i = 0; meta_arg[i] != '\0'; ++i){
